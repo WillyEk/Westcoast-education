@@ -36,7 +36,6 @@ a {
   text-decoration: none;
 }
 
-/* Kort för kurser */
 .gallery {
   display: grid;
   grid-template-columns: 1fr;
