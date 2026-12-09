@@ -1,0 +1,16 @@
+:root {
+  --primary-color: #0b3954;
+  --logo-color: #4fd1d9;
+  --text-color-light: #f5f5f5;
+  --text-color-dark: #333;
+  --text-color-muted: #5f6c7b;
+  --text-color-active: #4fd1d9;
+  --background-primary: #0e7490;
+  --background-dark: #072638;
+  --background-light: #eef4f7;
+  --background-card: #ffffff;
+  --button-color: #0e9aa7;
+  --button-hover-color: #0a7680;
+  --border-color: #dde3e9;
+  --border-highlight-color: #0e9aa7;
+}
