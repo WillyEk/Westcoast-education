@@ -1,0 +1,47 @@
+const gallery = document.querySelector("#courses-gallery");
+const initApp = () => {
+    loadCourses();
+};
+
+const loadCourses = () => {
+    const courseList = courses;
+    displayCourses(courseList);
+}
+
+const createCourseCard = (course) => {
+    const card = document.createElement("section");
+    card.classList.add("course-card");
+    return card;
+};
+
+const createSpan = (text, className) => {
+    const span = document.createElement("span");
+    span.textContent = text;
+    span.classList.add(className);
+    return span;
+}
+
+const createImage = (src,alt,id) => {
+    const image = document.createElement("img");
+    image.setAttribute("src", src);
+    image.setAttribute("alt", alt);
+    image.setAttribute("id", id);
+    return image;
+}
+
+const displayCourses = (courseList) => {
+    courseList.map((course) => {
+        const card = createCourseCard();
+        const info = createSpan(
+         `${course.kurstitel} ${course.kursnummer} ${course.kurslängd} ${course.plats} ${course.kursdatum} ${course.kursbeskrivning}`,
+      'image-info',
+);
+
+const image = createImage(course.imageUrl, course.kurstitel, course.id);
+        card.appendChild(image);
+        card.appendChild(info);
+        gallery.appendChild(card);
+    });
+}
+
+document.addEventListener("DOMContentLoaded", initApp);
