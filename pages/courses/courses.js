@@ -42,6 +42,18 @@ const image = createImage(course.imageUrl, course.kurstitel, course.id);
         card.appendChild(info);
         gallery.appendChild(card);
     });
+
+    const images = Array.from(document.querySelectorAll(".course-card"));
+    addImageNavigationClickHandler(images, "../details/details.html?")
 }
+
+const addImageNavigationClickHandler = (images, url) => {
+    images.map((image) => {
+        const id = image.getAttribute("id");
+        image.addEventListener("click", () => {
+            location.href = `${url}courseId=${id}`;
+        });
+    });
+};
 
 document.addEventListener("DOMContentLoaded", initApp);
