@@ -8,7 +8,7 @@ const loadCourses = () => {
     displayCourses(courseList);
 }
 
-const createCourseCard = (course) => {
+const createCourseCard = () => {
     const card = document.createElement("section");
     card.classList.add("course-card");
     return card;
