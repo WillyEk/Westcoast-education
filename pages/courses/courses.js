@@ -33,7 +33,7 @@ const displayCourses = (courseList) => {
     courseList.map((course) => {
         const card = createCourseCard();
         const info = createSpan(
-         `${course.kurstitel} ${course.kursnummer} ${course.kurslängd} ${course.plats} ${course.kursdatum} ${course.kursbeskrivning}`,
+         `${course.kursbeskrivning}`,
       'image-info',
 );
 
