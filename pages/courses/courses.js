@@ -43,7 +43,7 @@ const image = createImage(course.imageUrl, course.kurstitel, course.id);
         gallery.appendChild(card);
     });
 
-    const images = Array.from(document.querySelectorAll(".course-card"));
+    const images = Array.from(document.querySelectorAll(".course-card img"));
     addImageNavigationClickHandler(images, "../details/details.html?")
 }
 
