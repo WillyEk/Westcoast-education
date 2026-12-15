@@ -16,7 +16,26 @@ function createDisplay(course){
             <img src="${course.imageUrl}" alt="${course.kurstitel}" />
             <div class="info">
                 <h2>${course.kurstitel}</h2>
+            <div>
+                <span>Kursnummer</span>
+                <span>${course.kursnummer}</span>
             </div>
+            <div>
+                <span>Kurslängd</span>
+                <span>${course.kurslängd}</span>
+            </div>
+            <div>
+                <span>Plats</span>
+                <span>${course.plats}</span>
+            </div>
+            <div>
+                <span>Datum</span>
+                <span>${course.kursdatum}</span>
+            </div>
+            
+                <h3>Beskrivning:</h3>
+                <p>${course.kursbeskrivning}</p>
+        </div>
         </section>
     `;
 
