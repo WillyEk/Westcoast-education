@@ -1,0 +1,8 @@
+@import '../pages/courses/courses.css';
+
+.hero {
+  background: var(--primary-color);
+  color: var(--text-color-light);
+  text-align: center;
+  padding: 4rem 2rem;
+}
