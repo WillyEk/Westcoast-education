@@ -7,9 +7,20 @@ const initApp = () => {
     const course = courses.find((c) => c.id === courseId);
     console.log(course)
 
-    const image = document.createElement("img");
-    image.setAttribute("src", course.imageUrl);
-    detailsArea.appendChild(image);
+    detailsArea.innerHTML = createDisplay(course);
+};
+
+function createDisplay(course){
+   const html = `
+        <section class="card">
+            <img src="${course.imageUrl}" alt="${course.kurstitel}" />
+            <div class="info">
+                <h2>${course.kurstitel}</h2>
+            </div>
+        </section>
+    `;
+
+    return html;
 };
 
 document.addEventListener("DOMContentLoaded", initApp);
