@@ -4,10 +4,22 @@
 @import '../../assets/utilities.css';
 
 #details-area {
-  margin: 3rem;
+  max-width: 700px;
+  margin: 3rem auto;
 }
 
 #details-area img {
   max-width: 100%;
-  border-radius: 1rem;
+}
+
+.info {
+  padding: 1rem 2rem;
+}
+
+.info div {
+  margin-bottom: 0.5rem;
+}
+
+.info h3 {
+  margin-top: 1rem;
 }
