@@ -43,7 +43,7 @@ const courses = [
     imageUrl: "../../assets/images/typescript.jpg",
     kursdatum: "2027-04-15",
     kursbeskrivning: "Denna kurs ger en grundläggande förståelse för TypeScript, inklusive datatyper och hur man skriver säkrare JavaScript-kod.",
-    populär: false
+    populär: true
   },
 
   {
