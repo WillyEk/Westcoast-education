@@ -34,13 +34,24 @@ const displayCourses = (courseList) => {
         card.appendChild(info);
         gallery.appendChild(card);
     });
+    const images = Array.from(document.querySelectorAll(".course-card img"));
+    addImageNavigationClickHandler(images, "./pages/details/details.html?");
+};
+
+const addImageNavigationClickHandler = (images, url) => {
+    images.map((image) => {
+        const id = image.getAttribute("id");
+        image.addEventListener("click", () => {
+            location.href = `${url}courseId=${id}`;
+        });
+    });
 };
 
 const initApp = () => {
     const populäraKurser = courses.filter(
         (course) => course.populär === true
     );
-    console.log(populäraKurser)
+    console.log(populäraKurser);
 
     displayCourses(populäraKurser);
 };
