@@ -6,6 +6,13 @@ const passwordInput = document.querySelector("#password");
 function handleRegister(e) {
     e.preventDefault();
     console.log(nameInput.value, emailInput.value, passwordInput.value);
+    const user = {
+        namn: nameInput.value,
+        epost: emailInput.value,
+        lösenord: passwordInput.value,
+    };
+
+    addToStorage(user, "users");
 }
 
 form.addEventListener("submit", handleRegister);
