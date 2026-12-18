@@ -1,0 +1,15 @@
+@import '../../assets/site.css';
+@import '../../assets/navbar.css';
+@import '../../assets/colors.css';
+@import '../../assets/utilities.css';
+
+form {
+    max-width: 500px;
+    margin: 2rem auto;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+}
