@@ -37,8 +37,8 @@ function createDisplay(course) {
                 <p>${course.kursbeskrivning}</p>
 
             <div>
-                <button class="btn">Boka klassrum</button>
-                <button class="btn">Boka distans</button>
+                <a href="../login/login.html?courseId=${course.id}" class="btn">Boka klassrum</a>
+                <a href="../login/login.html?courseId=${course.id}" class="btn">Boka distans</a>
             </div>
         </div>
         </section>
