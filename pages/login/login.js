@@ -14,6 +14,7 @@ function handleLogin(e) {
 
     if (user){
         console.log("Inloggad");
+        location.href = "../booking/booking.html";
     }
     else{
         console.log("Fel Email eller Lösenord");
