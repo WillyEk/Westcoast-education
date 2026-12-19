@@ -11,6 +11,13 @@ function handleLogin(e) {
 
     const user = users.find((u) => u.epost === emailInput.value && u.lösenord === passwordInput.value);
     console.log(user);
+
+    if (user){
+        console.log("Inloggad");
+    }
+    else{
+        console.log("Fel Email eller Lösenord");
+    }
 };
 
 form.addEventListener("submit", handleLogin);
