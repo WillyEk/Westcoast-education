@@ -10,8 +10,8 @@ const initApp = () => {
     detailsArea.innerHTML = createDisplay(course);
 };
 
-function createDisplay(course){
-   const html = `
+function createDisplay(course) {
+    const html = `
         <section class="card">
             <img src="${course.imageUrl}" alt="${course.kurstitel}" />
             <div class="info">
@@ -35,6 +35,11 @@ function createDisplay(course){
             
                 <h3>Beskrivning:</h3>
                 <p>${course.kursbeskrivning}</p>
+
+            <div>
+                <button class="btn">Boka klassrum</button>
+                <button class="btn">Boka distans</button>
+            </div>
         </div>
         </section>
     `;
