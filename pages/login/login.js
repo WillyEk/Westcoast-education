@@ -8,6 +8,9 @@ function handleLogin(e) {
 
     const users = getFromStorage("users");
     console.log(users);
+
+    const user = users.find((u) => u.epost === emailInput.value && u.lösenord === passwordInput.value);
+    console.log(user);
 };
 
 form.addEventListener("submit", handleLogin);
