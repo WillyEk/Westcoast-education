@@ -10,7 +10,10 @@ const initApp = () => {
     console.log(bookings);
     courses.forEach((course) => {
         const courseBookings = bookings.filter((b) => b.courseId === course.id);
-        console.log(course.kurstitel, courseBookings);
+        bookingList.innerHTML += `<h3>${course.kurstitel}</h3>`;
+        courseBookings.forEach((b) => {
+            bookingList.innerHTML += `<p>${b.namn}, ${b.epost}</p>`;
+        });
     });
 };
 
