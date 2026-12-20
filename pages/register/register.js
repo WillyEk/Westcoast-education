@@ -13,7 +13,7 @@ function handleRegister(e) {
     };
 
     addToStorage(user, "users");
-    location.href = "../login/login.html";
+    location.href = "../login/login.html" + location.search;
 }
 
 form.addEventListener("submit", handleRegister);

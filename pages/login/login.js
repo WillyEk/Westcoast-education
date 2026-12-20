@@ -1,6 +1,8 @@
 const form = document.querySelector("#login-form");
 const emailInput = document.querySelector("#email");
 const passwordInput = document.querySelector("#password");
+const registerLink = document.querySelector("#register-link");
+registerLink.href = "../register/register.html" + location.search;
 
 function handleLogin(e) {
     e.preventDefault();
