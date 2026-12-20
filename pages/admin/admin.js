@@ -8,6 +8,10 @@ const bookingList = document.querySelector("#bookings-list");
 const initApp = () => {
     const bookings = getFromStorage("bookings");
     console.log(bookings);
+    courses.forEach((course) => {
+        const courseBookings = bookings.filter((b) => b.courseId === course.id);
+        console.log(course.kurstitel, courseBookings);
+    });
 };
 
 function handleAddCourse(e) {
