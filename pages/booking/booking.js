@@ -18,6 +18,7 @@ function handleBooking(e) {
     };
 
     console.log(booking);
+    addToStorage(booking, "bookings");
 };
 
 form.addEventListener("submit", handleBooking);
