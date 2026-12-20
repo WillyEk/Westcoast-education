@@ -3,6 +3,12 @@ const titleInput = document.querySelector("#title");
 const numberInput = document.querySelector("#number");
 const daysInput = document.querySelector("#days");
 const costInput = document.querySelector("#cost");
+const bookingList = document.querySelector("#bookings-list");
+
+const initApp = () => {
+    const bookings = getFromStorage("bookings");
+    console.log(bookings);
+};
 
 function handleAddCourse(e) {
     e.preventDefault();
@@ -19,3 +25,4 @@ function handleAddCourse(e) {
 };
 
 form.addEventListener("submit", handleAddCourse);
+document.addEventListener("DOMContentLoaded", initApp);
