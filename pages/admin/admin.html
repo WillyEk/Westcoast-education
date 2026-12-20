@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./admin.css" />
+    <script src="../../data/courses.js" defer></script>
+    <script src="../../scripts/storage.js" defer></script>
+    <script src="./admin.js" defer></script>
+    <title>Admin</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <ul class="menu">
+                    <li class="logo">
+                        <a href="../../index.html">Westcoast <span>Education</span></a>
+                    </li>
+                    <li class="toggle">
+                        <input class="menu-btn" type="checkbox" id="menu-btn" />
+                        <label class="menu-icon" for="menu-btn"><span class="nav-icon"></span>
+                        </label>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../../index.html">Start</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../courses/courses.html">Kurser</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="../login/login.html">Logga in</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1 class="page-title mt-3">Admin</h1>
+
+        <h2 class="center-text">Lägg till kurs</h2>
+        <form id="course-form">
+            <label for="title">Kurstitel</label>
+            <input type="text" id="title" />
+
+            <label for="number">Kursnummer</label>
+            <input type="text" id="number" />
+
+            <label for="days">Antal dagar</label>
+            <input type="number" id="days" />
+
+            <label for="cost">Kostnad</label>
+            <input type="number" id="cost" />
+
+            <button type="submit" class="btn">Lägg till</button>
+        </form>
+
+        <h2 class="center-text">Bokningar</h2>
+        <section id="bookings-list"></section>
+    </main>
+</body>
+
+</html>
