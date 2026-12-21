@@ -19,7 +19,7 @@ function createDisplay(course) {
                     <span>${course.kursnummer}</span>
                 </div>
                 <div>
-                    <span>Kurslängd</span>
+                    <span>Antal dagar</span>
                     <span>${course.kurslängd}</span>
                 </div>
                 <div>
