@@ -3,6 +3,7 @@ const nameInput = document.querySelector("#name");
 const addressInput = document.querySelector("#address");
 const emailInput = document.querySelector("#email");
 const phoneInput = document.querySelector("#phone");
+const message = document.querySelector("#message");
 
 function handleBooking(e) {
     e.preventDefault();
@@ -17,6 +18,8 @@ function handleBooking(e) {
     };
 
     addToStorage(booking, "bookings");
+    form.reset();
+    message.textContent = "Tack! Din bokning är klar.";
 };
 
 form.addEventListener("submit", handleBooking);
