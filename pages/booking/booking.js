@@ -5,6 +5,10 @@ const emailInput = document.querySelector("#email");
 const phoneInput = document.querySelector("#phone");
 const message = document.querySelector("#message");
 
+if (!location.search) {
+    location.href = "../courses/courses.html";
+}
+
 function handleBooking(e) {
     e.preventDefault();
 
