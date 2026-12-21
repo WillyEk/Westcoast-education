@@ -6,7 +6,7 @@ const initApp = () => {
 const loadCourses = () => {
     const courseList = courses;
     displayCourses(courseList);
-}
+};
 
 const createCourseCard = () => {
     const card = document.createElement("section");
@@ -19,33 +19,33 @@ const createSpan = (text, className) => {
     span.textContent = text;
     span.classList.add(className);
     return span;
-}
+};
 
-const createImage = (src,alt,id) => {
+const createImage = (src, alt, id) => {
     const image = document.createElement("img");
     image.setAttribute("src", src);
     image.setAttribute("alt", alt);
     image.setAttribute("id", id);
     return image;
-}
+};
 
 const displayCourses = (courseList) => {
     courseList.map((course) => {
         const card = createCourseCard();
         const info = createSpan(
-         `${course.kursbeskrivning}`,
-      'image-info',
-);
+            `${course.kursbeskrivning}`,
+            'image-info',
+        );
 
-const image = createImage(course.imageUrl, course.kurstitel, course.id);
+        const image = createImage(course.imageUrl, course.kurstitel, course.id);
         card.appendChild(image);
         card.appendChild(info);
         gallery.appendChild(card);
     });
 
     const images = Array.from(document.querySelectorAll(".course-card img"));
-    addImageNavigationClickHandler(images, "../details/details.html?")
-}
+    addImageNavigationClickHandler(images, "../details/details.html?");
+};
 
 const addImageNavigationClickHandler = (images, url) => {
     images.map((image) => {

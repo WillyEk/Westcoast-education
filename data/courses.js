@@ -12,7 +12,7 @@ const courses = [
   },
   {
     id: 2,
-    kurstitel: "React", 
+    kurstitel: "React",
     kursnummer: "2",
     kurslängd: "30 dagar",
     plats: "Klassrum och Distans",
@@ -24,7 +24,7 @@ const courses = [
 
   {
     id: 3,
-    kurstitel: "UX-design", 
+    kurstitel: "UX-design",
     kursnummer: "3",
     kurslängd: "30 dagar",
     plats: "Klassrum och Distans",
@@ -36,7 +36,7 @@ const courses = [
 
   {
     id: 4,
-    kurstitel: "TypeScript", 
+    kurstitel: "TypeScript",
     kursnummer: "4",
     kurslängd: "30 dagar",
     plats: "Klassrum och Distans",
@@ -48,7 +48,7 @@ const courses = [
 
   {
     id: 5,
-    kurstitel: "Databaser med SQL", 
+    kurstitel: "Databaser med SQL",
     kursnummer: "5",
     kurslängd: "30 dagar",
     plats: "Klassrum och Distans",
@@ -60,7 +60,7 @@ const courses = [
 
   {
     id: 6,
-    kurstitel: "CSS", 
+    kurstitel: "CSS",
     kursnummer: "6",
     kurslängd: "30 dagar",
     plats: "Klassrum och Distans",
