@@ -6,19 +6,15 @@ registerLink.href = "../register/register.html" + location.search;
 
 function handleLogin(e) {
     e.preventDefault();
-    console.log(emailInput.value, passwordInput.value);
 
     const users = getFromStorage("users");
-    console.log(users);
 
     const user = users.find((u) => u.epost === emailInput.value && u.lösenord === passwordInput.value);
-    console.log(user);
 
-    if (user){
-        console.log("Inloggad");
+    if (user) {
         location.href = "../booking/booking.html" + location.search;
     }
-    else{
+    else {
         console.log("Fel Email eller Lösenord");
     }
 };

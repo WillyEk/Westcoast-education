@@ -7,7 +7,6 @@ const bookingList = document.querySelector("#bookings-list");
 
 const initApp = () => {
     const bookings = getFromStorage("bookings");
-    console.log(bookings);
     courses.forEach((course) => {
         const courseBookings = bookings.filter((b) => b.courseId === course.id);
         bookingList.innerHTML += `<h3>${course.kurstitel}</h3>`;
@@ -19,7 +18,6 @@ const initApp = () => {
 
 function handleAddCourse(e) {
     e.preventDefault();
-    console.log(titleInput.value, numberInput.value, daysInput.value, costInput.value);
 
     const course = {
         kurstitel: titleInput.value,
@@ -27,7 +25,6 @@ function handleAddCourse(e) {
         antalDagar: daysInput.value,
         kostnad: costInput.value,
     };
-    console.log(course);
     addToStorage(course, "courses");
 };
 

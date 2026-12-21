@@ -6,7 +6,6 @@ const phoneInput = document.querySelector("#phone");
 
 function handleBooking(e) {
     e.preventDefault();
-    console.log(nameInput.value, addressInput.value, emailInput.value, phoneInput.value);
 
     const courseId = Number(location.search.split("=")[1]);
     const booking = {
@@ -17,7 +16,6 @@ function handleBooking(e) {
         mobil: phoneInput.value,
     };
 
-    console.log(booking);
     addToStorage(booking, "bookings");
 };
 
